@@ -4,12 +4,12 @@ PackageIdentifier: BjoernWemhoener.AstroFly
 PackageVersion: 1.0.0
 PackageLocale: en-US
 Publisher: Björn Wemhöner
-PublisherUrl: https://github.com/YOUR_GITHUB_USERNAME/astro-fly
-PublisherSupportUrl: https://github.com/YOUR_GITHUB_USERNAME/astro-fly/issues
+PublisherUrl: https://github.com/bjoernwemhoener-tech/astro-fly
+PublisherSupportUrl: https://github.com/bjoernwemhoener-tech/astro-fly/issues
 PackageName: Astro Fly
-PackageUrl: https://github.com/YOUR_GITHUB_USERNAME/astro-fly
+PackageUrl: https://github.com/bjoernwemhoener-tech/astro-fly
 License: MIT
-LicenseUrl: https://github.com/YOUR_GITHUB_USERNAME/astro-fly/blob/main/LICENSE
+LicenseUrl: https://github.com/bjoernwemhoener-tech/astro-fly/blob/main/LICENSE
 ShortDescription: 3D Astrophotography Star Flythrough Video Generator
 Description: >-
   Astro Fly creates smooth 3D star-flythrough animations from astrophotography images

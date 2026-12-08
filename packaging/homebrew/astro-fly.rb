@@ -5,10 +5,10 @@ cask "astro-fly" do
   sha256 arm:   "REPLACE_WITH_ARM64_DMG_SHA256_FROM_RELEASE",
          intel: "REPLACE_WITH_X86_64_DMG_SHA256_FROM_RELEASE"
 
-  url "https://github.com/YOUR_GITHUB_USERNAME/astro-fly/releases/download/v#{version}/Astro-Fly-macOS-#{arch}.dmg"
+  url "https://github.com/bjoernwemhoener-tech/astro-fly/releases/download/v#{version}/Astro-Fly-macOS-#{arch}.dmg"
   name "Astro Fly"
   desc "3D Astrophotography Star Flythrough Video Generator"
-  homepage "https://github.com/YOUR_GITHUB_USERNAME/astro-fly"
+  homepage "https://github.com/bjoernwemhoener-tech/astro-fly"
 
   # Automatically installs FFmpeg for MP4 (H.264 / HEVC) and MOV (ProRes 422) video export
   depends_on formula: "ffmpeg"

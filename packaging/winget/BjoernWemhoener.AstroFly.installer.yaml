@@ -12,7 +12,7 @@ Dependencies:
     - PackageIdentifier: Gyan.FFmpeg
 Installers:
   - Architecture: x64
-    InstallerUrl: https://github.com/YOUR_GITHUB_USERNAME/astro-fly/releases/download/v1.0.0/Astro-Fly-Windows-x64.zip
+    InstallerUrl: https://github.com/bjoernwemhoener-tech/astro-fly/releases/download/v1.0.0/Astro-Fly-Windows-x64.zip
     InstallerSha256: REPLACE_WITH_WINDOWS_ZIP_SHA256_FROM_RELEASE
 ManifestType: installer
 ManifestVersion: 1.6.0
