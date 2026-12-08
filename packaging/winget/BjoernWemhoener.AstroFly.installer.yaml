@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.6.0.schema.json
+
+PackageIdentifier: BjoernWemhoener.AstroFly
+PackageVersion: 1.0.0
+InstallerType: zip
+NestedInstallerType: portable
+NestedInstallerFiles:
+  - RelativeFilePath: astro-fly.exe
+    PortableCommandAlias: astro-fly
+Dependencies:
+  PackageDependencies:
+    - PackageIdentifier: Gyan.FFmpeg
+Installers:
+  - Architecture: x64
+    InstallerUrl: https://github.com/YOUR_GITHUB_USERNAME/astro-fly/releases/download/v1.0.0/Astro-Fly-Windows-x64.zip
+    InstallerSha256: REPLACE_WITH_WINDOWS_ZIP_SHA256_FROM_RELEASE
+ManifestType: installer
+ManifestVersion: 1.6.0

@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.locale.1.6.0.schema.json
+
+PackageIdentifier: BjoernWemhoener.AstroFly
+PackageVersion: 1.0.0
+PackageLocale: de-DE
+Publisher: Björn Wemhöner
+PackageName: Astro Fly
+ShortDescription: 3D-Sternenflug-Videogenerator für Astrofotografie
+Description: >-
+  Astro Fly erstellt räumliche 3D-Sternenflug-Animationen aus Astrofotografie-Aufnahmen
+  (Starless + Stars-Only als FITS, TIFF 16/32-Bit, PNG oder JPEG) und exportiert Videos
+  als MP4 (H.264 / HEVC), MOV (ProRes 422) oder PNG/TIFF-Einzelbildsequenzen.
+ManifestType: locale
+ManifestVersion: 1.6.0

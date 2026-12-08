@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=https://aka.ms/winget-manifest.defaultLocale.1.6.0.schema.json
+
+PackageIdentifier: BjoernWemhoener.AstroFly
+PackageVersion: 1.0.0
+PackageLocale: en-US
+Publisher: Björn Wemhöner
+PublisherUrl: https://github.com/YOUR_GITHUB_USERNAME/astro-fly
+PublisherSupportUrl: https://github.com/YOUR_GITHUB_USERNAME/astro-fly/issues
+PackageName: Astro Fly
+PackageUrl: https://github.com/YOUR_GITHUB_USERNAME/astro-fly
+License: MIT
+LicenseUrl: https://github.com/YOUR_GITHUB_USERNAME/astro-fly/blob/main/LICENSE
+ShortDescription: 3D Astrophotography Star Flythrough Video Generator
+Description: >-
+  Astro Fly creates smooth 3D star-flythrough animations from astrophotography images
+  (Starless + Stars-Only in FITS, TIFF 16/32-bit, PNG, or JPEG) and exports them as
+  MP4 (H.264 / HEVC), MOV (ProRes 422), or PNG/TIFF frame sequences.
+Tags:
+  - astrophotography
+  - astronomy
+  - fits
+  - video
+  - 3d
+ManifestType: defaultLocale
+ManifestVersion: 1.6.0
