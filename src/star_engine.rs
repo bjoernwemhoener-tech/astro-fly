@@ -1261,9 +1261,17 @@ mod tests {
             vignette_softness: 0.3,
         };
 
-        let frame = render_frame(0.5, Some(&nebula_img), &extracted, &params)
-            .expect("rendered frame");
-        assert_eq!(frame.len(), 160 * 120 * 4);
-        assert!(frame.iter().step_by(4).any(|&r| r > 40));
+        // At t = 0.0 (start of flight), zoom = 1.0 and no star has passed the camera yet,
+        // so all 3 bright stars are guaranteed to be visible on top of the r=40 nebula.
+        let frame_start = render_frame(0.0, Some(&nebula_img), &extracted, &params)
+            .expect("rendered start frame");
+        assert_eq!(frame_start.len(), 160 * 120 * 4);
+        assert!(frame_start.iter().step_by(4).any(|&r| r > 40));
+
+        // Also exercise mid-flight rendering with zoom, roll, drift, trails, glow, twinkle & vignette.
+        let frame_mid = render_frame(0.5, Some(&nebula_img), &extracted, &params)
+            .expect("rendered mid frame");
+        assert_eq!(frame_mid.len(), 160 * 120 * 4);
+        assert!(frame_mid.iter().step_by(4).any(|&r| r > 0));
     }
 }

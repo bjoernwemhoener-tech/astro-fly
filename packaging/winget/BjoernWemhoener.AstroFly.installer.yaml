@@ -13,6 +13,6 @@ Dependencies:
 Installers:
   - Architecture: x64
     InstallerUrl: https://github.com/bjoernwemhoener-tech/astro-fly/releases/download/v1.0.0/Astro-Fly-Windows-x64.zip
-    InstallerSha256: REPLACE_WITH_WINDOWS_ZIP_SHA256_FROM_RELEASE
+    InstallerSha256: E71AEA2D95B2582AA428997464F5FB05257709E45829CD639AFF7E873C09DBBB
 ManifestType: installer
 ManifestVersion: 1.6.0
