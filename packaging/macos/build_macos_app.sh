@@ -16,8 +16,10 @@ cp "${BIN_PATH}" "${APP_DIR}/Contents/MacOS/astro-fly"
 chmod +x "${APP_DIR}/Contents/MacOS/astro-fly"
 cp packaging/macos/Info.plist "${APP_DIR}/Contents/Info.plist"
 
-# Build .icns icon from assets/icon_1024.png if iconutil & sips are available
-if command -v sips >/dev/null 2>&1 && command -v iconutil >/dev/null 2>&1 && [ -f "assets/icon_1024.png" ]; then
+# Copy prebuilt macOS .icns icon (or fall back to iconutil if missing)
+if [ -f "assets/AppIcon.icns" ]; then
+    cp "assets/AppIcon.icns" "${APP_DIR}/Contents/Resources/AppIcon.icns"
+elif command -v sips >/dev/null 2>&1 && command -v iconutil >/dev/null 2>&1 && [ -f "assets/icon_1024.png" ]; then
     ICONSET_DIR="${OUT_DIR}/AppIcon.iconset"
     rm -rf "${ICONSET_DIR}"
     mkdir -p "${ICONSET_DIR}"
@@ -48,6 +50,7 @@ ditto -c -k --sequesterRsrc --keepParent "${APP_DIR}" "${ZIP_PATH}"
 # Create DMG installer image
 DMG_PATH="${OUT_DIR}/Astro-Fly-macOS-${ARCH_LABEL}.dmg"
 DMG_STAGE="${OUT_DIR}/dmg_stage_${ARCH_LABEL}"
+trap 'rm -rf "${DMG_STAGE}"' EXIT
 rm -rf "${DMG_STAGE}" "${DMG_PATH}"
 mkdir -p "${DMG_STAGE}"
 cp -R "${APP_DIR}" "${DMG_STAGE}/"
